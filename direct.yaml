@@ -1,6 +1,6 @@
 # CN 国内规则集（Egern 原生格式）
 # 来源: QuixoticHeart cn.yaml + blackmatrix7 ChinaMaxNoIP + MetaCubeX geosite cn + Loyalsoldier direct（国内部分）+ Hackl0us CN + 人工补漏，合并去重
-# 更新: 2026-12-20 | 共 112670 条
+# 更新: 2026-12-21 | 共 112675 条
 
 no_resolve: true
 domain_set:
@@ -40686,6 +40686,7 @@ domain_suffix_set:
 - qiieer.net
 - qiivoo.com
 - qijedu.com
+- qijing.net
 - qijuan.com
 - qijucn.com
 - qikanw.com
@@ -49572,6 +49573,7 @@ domain_suffix_set:
 - bing400.com
 - bingdoc.com
 - bingfan.com
+- bingimg.xyz
 - binglai.net
 - bingsin.com
 - bingyan.net
@@ -51202,6 +51204,7 @@ domain_suffix_set:
 - ddyjapp.com
 - deansys.com
 - dearedu.com
+- debug.group
 - debuycn.com
 - declous.com
 - decohome.cc
@@ -55774,6 +55777,7 @@ domain_suffix_set:
 - kuaicad.com
 - kuaidim.com
 - kuaihou.com
+- kuaikan.com
 - kuaikan.ink
 - kuaikao.com
 - kuaile8.com
@@ -68683,6 +68687,7 @@ domain_suffix_set:
 - houhoucn.com
 - houngfuh.com
 - houquner.com
+- hourenlx.com
 - house086.com
 - house178.com
 - house365.com

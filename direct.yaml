@@ -1,6 +1,6 @@
 # CN 国内规则集（Egern 原生格式）
 # 来源: QuixoticHeart cn.yaml + blackmatrix7 ChinaMaxNoIP + MetaCubeX geosite cn + Loyalsoldier direct（国内部分）+ Hackl0us CN + 人工补漏，合并去重
-# 更新: 2026-12-22 | 共 112688 条
+# 更新: 2026-12-22 | 共 112683 条
 
 no_resolve: true
 domain_set:
@@ -31241,7 +31241,6 @@ domain_suffix_set:
 - devclub.cc
 - devedu.net
 - devemi.com
-- dewuhd.com
 - dexiya.com
 - dexuee.com
 - deyayk.com
@@ -42204,7 +42203,6 @@ domain_suffix_set:
 - skjcsc.com
 - skktec.com
 - skland.com
-- skland.net
 - skpssz.com
 - sksdwl.com
 - skslfd.com
@@ -51265,7 +51263,6 @@ domain_suffix_set:
 - deweier.com
 - deweisi.net
 - dewucdn.com
-- dewuhui.com
 - dexi009.com
 - dexian.mobi
 - dexinhr.com
@@ -58487,6 +58484,7 @@ domain_suffix_set:
 - rsdznjj.com
 - rssdtec.com
 - rsttest.com
+- rt-mart.com
 - rtalink.com
 - rtbasia.com
 - rtbwave.com
@@ -66454,7 +66452,6 @@ domain_suffix_set:
 - devework.com
 - devourad.com
 - devui.design
-- dewu-inc.com
 - dewumall.com
 - dexingrv.com
 - dexueedu.com
@@ -72207,6 +72204,7 @@ domain_suffix_set:
 - qazwobdu.com
 - qbjwater.com
 - qcaipiao.com
+- qcclegal.com
 - qcdntest.com
 - qcdntest.net
 - qchouses.com
@@ -89860,7 +89858,6 @@ domain_suffix_set:
 - devops-dev.com
 - dewu-inner.com
 - dewu-inner.net
-- dewuyouhui.com
 - dexingroup.com
 - dfebda0512.vip
 - dfmcastrol.com
@@ -99284,7 +99281,6 @@ domain_suffix_set:
 - pengchenglx.com
 - pengrui-ssj.com
 - pengyihotel.com
-- pengyoudewu.com
 - pengyuanled.com
 - pepresource.com
 - pepsimeipai.com
@@ -108992,7 +108988,6 @@ domain_suffix_set:
 - playbattleaces.com
 - playdeltaforce.com
 - playerinfinite.com
-- poizon-support.com
 - polyflowenergy.com
 - powerchinashow.com
 - powerflow-tech.com

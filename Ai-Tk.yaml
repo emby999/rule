@@ -1,7 +1,7 @@
 # AI + TikTok + 虚拟货币分流规则合集
 # 合并自 blackmatrix7 (TikTok/OpenAI)、Repcz (TikTok/OpenAI/AI/Crypto)、EAlyce (OpenAI)、YUDIDIFEI (AI)、yfamilys (Binance) 共 9 个规则集，去重后合并为 Egern 规则集格式
-# 更新: 2026-12-21 | 共 847 条
-# 另人工补充 99 条（主流交易所/钱包/DeFi/AI 服务 + 多源对比分析补漏）
+# 更新: 2026-12-22 | 共 853 条
+# 另人工补充 105 条（主流交易所/钱包/DeFi/AI 服务 + 多源对比分析补漏）
 
 no_resolve: true
 domain_set:
@@ -243,6 +243,7 @@ domain_suffix_set:
   - bitmart.com
   - bitmex.com
   - bitnodes.earn.com
+  - bitopro.com
   - bitquick.co
   - bitrue.com
   - bitsquare.io
@@ -273,6 +274,7 @@ domain_suffix_set:
   - bscscan.com
   - btc.com
   - btcbox.co.jp
+  - btcc.com
   - bybit.com
   - bybit.eu
   - bybit.kz
@@ -424,6 +426,7 @@ domain_suffix_set:
   - duck.ai
   - duneanalytics.com
   - dydx.exchange
+  - earendil.com
   - earni.fi
   - edgeservices.bing.com
   - eigent.ai
@@ -652,6 +655,7 @@ domain_suffix_set:
   - optimism.io
   - osl.com
   - otter.ai
+  - ourbit.com
   - oystermercury.top
   - pancakeswap.com
   - pancakeswap.finance
@@ -663,6 +667,7 @@ domain_suffix_set:
   - phemex.com
   - phind.com
   - pi.ai
+  - pi.dev
   - pika.art
   - pionex.com
   - pixverse.ai
@@ -819,6 +824,7 @@ domain_suffix_set:
   - walletconnect.org
   - watchtheburn.com
   - wbtc.network
+  - weex.com
   - whitebit.com
   - windsurf.build
   - windsurf.com

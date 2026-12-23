@@ -1,6 +1,6 @@
 # AI + TikTok + 虚拟货币分流规则合集
 # 合并自 blackmatrix7 (TikTok/OpenAI)、Repcz (TikTok/OpenAI/AI/Crypto)、EAlyce (OpenAI)、YUDIDIFEI (AI)、yfamilys (Binance) 共 9 个规则集，去重后合并为 Egern 规则集格式
-# 更新: 2026-12-22 | 共 853 条
+# 更新: 2026-12-23 | 共 889 条
 # 另人工补充 105 条（主流交易所/钱包/DeFi/AI 服务 + 多源对比分析补漏）
 
 no_resolve: true
@@ -32,8 +32,10 @@ domain_set:
   - aws-toolkit-language-servers.amazonaws.com
   - browser-intake-datadoghq.com
   - browser-intake-us5-datadoghq.com
+  - build.nvidia.com
   - cdn.growthbook.io
   - cdn.usefathom.com
+  - clawhub.com
   - client-telemetry.us-east-1.amazonaws.com
   - cloudaicompanion.googleapis.com
   - cocacola.co.jp
@@ -56,6 +58,7 @@ domain_set:
   - http-intake.logs.us5.datadoghq.com
   - idetoolkits-hostedfiles.amazonaws.com
   - idetoolkits.amazonwebservices.com
+  - images.higgs.ai
   - imagine.meta.com
   - in.appcenter.ms
   - lf16-campaign.ttlstatic.com
@@ -102,6 +105,7 @@ domain_set:
   - roovza-launches.appsflyersdk.com
   - roovza.inapps.appsflyersdk.com
   - roovza.skadsdk.appsflyersdk.com
+  - runway-static-assets.s3.amazonaws.com
   - sam2.metademolab.com
   - self.events.data.microsoft.com
   - servd-anthropic-website.b-cdn.net
@@ -112,6 +116,7 @@ domain_set:
   - token-api.metaswap.codefi.network
   - webchannel-alkalimakersuite-pa.clients.google.com
   - www.bing.com
+  - www.clawhub.com
   - zftksc.cdn-settings.appsflyersdk.com
   - zftksc.launches.appsflyersdk.com
   - testflight.apple.com
@@ -151,6 +156,7 @@ domain_suffix_set:
   - aiplatform.googleapis.com
   - aisandbox-pa.googleapis.com
   - aistudio.google.com
+  - aiva.ai
   - alchemy.com
   - algolia.net
   - ampcode.com
@@ -189,6 +195,7 @@ domain_suffix_set:
   - awsstatic.com
   - bard.google.com
   - basescan.org
+  - beatoven.ai
   - bfl.ai
   - bgstatic.com
   - bibox.com
@@ -299,7 +306,9 @@ domain_suffix_set:
   - capcutapi.com
   - capcutapi.us
   - capcutstatic.com
+  - cartesia.ai
   - cbeci.org
+  - cdn-luma.com
   - cerebras.ai
   - cex.io
   - chainalysis.com
@@ -396,6 +405,7 @@ domain_suffix_set:
   - dappradar.com
   - dcabtc.com
   - debank.com
+  - deepgram.com
   - deepinfra.com
   - deepl.com
   - deepmind.com
@@ -420,9 +430,12 @@ domain_suffix_set:
   - docs.lotu.sh
   - dogecoin.com
   - dola.com
+  - domoai.app
+  - domoai.com
   - dovemetrics.com
   - dreamgen.com
   - dropsearn.com
+  - dubverse.ai
   - duck.ai
   - duneanalytics.com
   - dydx.exchange
@@ -433,6 +446,7 @@ domain_suffix_set:
   - elevenlabs.com
   - elevenlabs.io
   - elevenlabsusercontent.com
+  - elevenmusic.io
   - envato-static.com
   - envato.com
   - envatousercontent.com
@@ -456,6 +470,8 @@ domain_suffix_set:
   - f2pool.com
   - factory.ai
   - fal.ai
+  - fal.run
+  - falrun.com
   - featuregates.org
   - filecoin.io
   - firebaseinstallations.googleapis.com
@@ -467,6 +483,7 @@ domain_suffix_set:
   - flova.ai
   - flow.google
   - flow.google.com
+  - flowmusic.app
   - fragment.com
   - ftx.com
   - g.ai
@@ -529,9 +546,8 @@ domain_suffix_set:
   - intercomcdn.com
   - interface.feedback
   - intotheblock.com
+  - invideo.io
   - ipfs.io
-  - ipstatp.com
-  - isnssdk.com
   - jasper.ai
   - jaxx.io
   - jetbrains.ai
@@ -547,6 +563,7 @@ domain_suffix_set:
   - kraken.com
   - krea.ai
   - kucoin.com
+  - kvantora.ai
   - labs.google
   - labs.google.com
   - labstailwind.pa.googleapis.com
@@ -571,13 +588,20 @@ domain_suffix_set:
   - loanscan.io
   - localbitcoins.com
   - localbitcoinschain.com
+  - loudly.com
+  - loudme.ai
+  - lovable.app
   - lovable.dev
+  - lovableproject.com
   - lovart.ai
   - lpsnmedia.net
+  - ltx.io
+  - ltx.studio
   - luma.ai
   - lumalabs.ai
   - magiceden.io
   - magicpath.ai
+  - magnific.ai
   - magnific.com
   - makerdao.com
   - makersplace.com
@@ -606,10 +630,12 @@ domain_suffix_set:
   - modelcontextprotocol.org
   - moonshot.ai
   - mozilla.ai
+  - murf.ai
   - muscdn.com
   - muse.ai
   - musemuse.cn
   - musical.ly
+  - musicgpt.com
   - muthos.com
   - myetherwallet.com
   - nansen.ai
@@ -623,6 +649,7 @@ domain_suffix_set:
   - notebooklm.google
   - notebooklm.google.com
   - notegpt.io
+  - notegpt.jp
   - notion.site
   - notion.so
   - nousresearch.com
@@ -684,7 +711,7 @@ domain_suffix_set:
   - primeintellect.ai
   - proactivebackend-pa.googleapis.com
   - probit.com
-  - pstatp.com
+  - producer.ai
   - pump.fun
   - q.eu-central-1.amazonaws.com
   - q.us-east-1.amazonaws.com
@@ -692,6 +719,7 @@ domain_suffix_set:
   - quicknode.com
   - rabby.io
   - rainbow.me
+  - rask.ai
   - raydium.io
   - recraft.ai
   - reka.ai
@@ -699,6 +727,7 @@ domain_suffix_set:
   - repl.it
   - replicate.com
   - replicate.delivery
+  - replicateassets.com
   - replit.app
   - replit.com
   - replit.dev
@@ -717,21 +746,23 @@ domain_suffix_set:
   - searchgpt.com
   - segment.io
   - sentry.io
-  - sgpstatp.com
-  - sgsnssdk.com
   - sider.ai
   - sillylittleguy.org
   - smoot.apple.com
   - snowtrace.io
-  - snssdk.com
   - solana.com
   - solscan.io
+  - sonauto.ai
   - sora.com
+  - soundraw.io
   - sourcegraph.com
   - spacexsi.com
+  - speechify.ai
+  - speechify.com
   - spicywriter.com
   - sso.amazonaws.com
   - stability.ai
+  - stableaudio.com
   - starling.zijieapi.com
   - stateofthedapps.com
   - statsigapi.net
@@ -790,6 +821,7 @@ domain_suffix_set:
   - tradingview.com
   - trae-api-sg.mchost.guru
   - trae.ai
+  - treblo.com
   - trezor.io
   - tripo3d.ai
   - tron-sg.bytelemon.com
@@ -807,9 +839,11 @@ domain_suffix_set:
   - ttoverseaus.net
   - ttwebview.com
   - ttwstatic.com
+  - typecast.ai
   - typesafe.ai
   - tzvbfs.com
   - udio.com
+  - undetectable.ai
   - unisat.io
   - uniswap.org
   - upbit.com
@@ -819,7 +853,9 @@ domain_suffix_set:
   - vfat.tools
   - vibes.ai
   - viewbase.com
+  - viggle.ai
   - vitalik.ca
+  - voyageai.com
   - walletconnect.com
   - walletconnect.org
   - watchtheburn.com

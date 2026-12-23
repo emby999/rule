@@ -1,6 +1,6 @@
 # CN 国内规则集（Egern 原生格式）
 # 来源: QuixoticHeart cn.yaml + blackmatrix7 ChinaMaxNoIP + MetaCubeX geosite cn + Loyalsoldier direct（国内部分）+ Hackl0us CN + 人工补漏，合并去重
-# 更新: 2026-12-22 | 共 112683 条
+# 更新: 2026-12-23 | 共 112686 条
 
 no_resolve: true
 domain_set:
@@ -60,7 +60,6 @@ domain_set:
 - 156zy.suyunbo.tv
 - hls.qguiyang.com
 - hls.qxtv0763.com
-- itunes.apple.com
 - live.sjsgdzx.com
 - live.tvbaoji.com
 - live.ybtvyun.com
@@ -68506,6 +68505,7 @@ domain_suffix_set:
 - hezibook.com
 - hezongyy.com
 - hfhuamei.com
+- hfjiyuan.com
 - hfjzzsxh.com
 - hfkeheng.com
 - hfkenfan.com
@@ -90041,6 +90041,7 @@ domain_suffix_set:
 - duolegouji.com
 - duoluodeyu.com
 - duomicheng.com
+- duoshanapp.com
 - duotoupiao.com
 - duoweisoft.com
 - dusaiphoto.com
@@ -103300,6 +103301,7 @@ domain_suffix_set:
 - itaoxiaoshuo.com
 - itcodemonkey.com
 - itigergrowth.com
+- itunes.apple.com
 - iusertracker.com
 - ivolces-test.com
 - iyishengyuan.com
@@ -103558,6 +103560,7 @@ domain_suffix_set:
 - laplace-semi.com
 - larksuitecdn.com
 - lattefinance.com
+- lattoflex-cn.com
 - lawinfochina.com
 - lawipcompass.com
 - lawrencetsui.com

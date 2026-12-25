@@ -1,6 +1,6 @@
 # AI + TikTok + 虚拟货币分流规则合集
 # 合并自 blackmatrix7 (TikTok/OpenAI)、Repcz (TikTok/OpenAI/AI/Crypto)、EAlyce (OpenAI)、YUDIDIFEI (AI)、yfamilys (Binance) 共 9 个规则集，去重后合并为 Egern 规则集格式
-# 更新: 2026-12-24 | 共 894 条
+# 更新: 2026-12-25 | 共 899 条
 # 另人工补充 105 条（主流交易所/钱包/DeFi/AI 服务 + 多源对比分析补漏）
 
 no_resolve: true
@@ -8,9 +8,11 @@ domain_set:
   - 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - accountscenter.meta.com
   - ai.developer.meta.com
+  - ai.google
   - aicode.clients.google.com
   - alkalicore-pa.clients.google.com
   - alkalimakersuite-pa.clients.google.com
+  - alkalimakersuiteapplets.pa.clients.google.com
   - anthropic-com.ghost.io
   - anthropic.com.cdn.cloudflare.net
   - antigravity-pa.googleapis.com
@@ -114,6 +116,7 @@ domain_set:
   - storage.googleapis.com
   - sydney.bing.com
   - token-api.metaswap.codefi.network
+  - us-central1-speechifymobile.cloudfunctions.net
   - webchannel-alkalimakersuite-pa.clients.google.com
   - www.bing.com
   - www.clawhub.com
@@ -143,6 +146,7 @@ domain_suffix_set:
   - ai.azure.com
   - ai.cloudflare.com
   - ai.com
+  - ai.dev
   - ai.google.dev
   - ai.jetbrains.com
   - ai.meta.com
@@ -645,6 +649,7 @@ domain_suffix_set:
   - nftgo.io
   - nftscan.com
   - nftstatic.com
+  - noiz.ai
   - nonfungible.com
   - notebook.google
   - notebook.google.com

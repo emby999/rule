@@ -1,6 +1,6 @@
 # CN 国内规则集（Egern 原生格式）
 # 来源: QuixoticHeart cn.yaml + blackmatrix7 ChinaMaxNoIP + MetaCubeX geosite cn + Loyalsoldier direct（国内部分）+ Hackl0us CN + 人工补漏，合并去重
-# 更新: 2026-12-24 | 共 112689 条
+# 更新: 2026-12-25 | 共 112717 条
 
 no_resolve: true
 domain_set:
@@ -2006,6 +2006,7 @@ domain_suffix_set:
 - js3.org
 - jser.io
 - jsh.com
+- jsj.top
 - jsjd.cc
 - jssc.cc
 - jtn.com
@@ -4787,6 +4788,7 @@ domain_suffix_set:
 - cgzy.net
 - chain.cc
 - chan.ink
+- chat.top
 - chaz.fun
 - chda.net
 - che0.com
@@ -6889,6 +6891,7 @@ domain_suffix_set:
 - ldbj.com
 - le365.cc
 - lean.ren
+- lebo.top
 - lede.com
 - ledo.com
 - ledu.com
@@ -8874,6 +8877,7 @@ domain_suffix_set:
 - wx8h.com
 - wx8s.com
 - wxaz.net
+- wxdw.top
 - wxfr.net
 - wxrb.com
 - wxrc.com
@@ -8980,6 +8984,7 @@ domain_suffix_set:
 - xgdq.com
 - xgiu.com
 - xgqq.com
+- xgzb.top
 - xh39.com
 - xhby.net
 - xhcs.com
@@ -9819,6 +9824,7 @@ domain_suffix_set:
 - zun9.com
 - zuo3.com
 - zw69.com
+- zway.top
 - zwda.com
 - zwdn.com
 - zwfw.com
@@ -10913,6 +10919,7 @@ domain_suffix_set:
 - 51zhi.com
 - 51zjb.com
 - 51zmt.net
+- 51zmt.top
 - 51znt.com
 - 51zsb.net
 - 51zwd.com
@@ -12386,6 +12393,7 @@ domain_suffix_set:
 - bdall.com
 - bdatu.com
 - bdbae.com
+- bdcat.top
 - bdcgz.com
 - bddlm.com
 - bdimg.com
@@ -20618,6 +20626,7 @@ domain_suffix_set:
 - plc11.com
 - plcjs.com
 - plex2.com
+- pljzy.top
 - plnav.com
 - plsbd.com
 - pltgd.com
@@ -22472,6 +22481,7 @@ domain_suffix_set:
 - tchzt.com
 - tchzx.com
 - tckwj.com
+- tclai.top
 - tcljd.com
 - tcmer.com
 - tcmmh.com
@@ -23283,6 +23293,7 @@ domain_suffix_set:
 - vrtyg.com
 - vrzwk.com
 - vrzwk.net
+- vrzwk.top
 - vsane.com
 - vsaol.com
 - vsean.net
@@ -30432,6 +30443,7 @@ domain_suffix_set:
 - coodir.com
 - coohua.com
 - cooioo.com
+- coolab.top
 - coolaf.com
 - coolaw.com
 - coolcar.cc
@@ -36095,6 +36107,7 @@ domain_suffix_set:
 - ilufan.com
 - ilydjk.com
 - imaccn.com
+- imacos.top
 - imaibo.net
 - imaitu.com
 - imalun.com
@@ -41262,6 +41275,7 @@ domain_suffix_set:
 - saasta.net
 - saayaa.com
 - sadidc.com
+- saduck.top
 - saebbs.com
 - saf158.com
 - safbon.com
@@ -43329,6 +43343,7 @@ domain_suffix_set:
 - thmall.com
 - thmins.com
 - thmnet.com
+- threep.top
 - ths123.com
 - thtfpc.com
 - thunis.com
@@ -43999,6 +44014,7 @@ domain_suffix_set:
 - vbsemi.com
 - vbw432.com
 - vcbeat.net
+- vcbeat.top
 - vcchar.com
 - vcdnga.com
 - vcgapi.com
@@ -46503,6 +46519,7 @@ domain_suffix_set:
 - yyjxkj.com
 - yyk100.com
 - yyquan.vip
+- yyshub.top
 - yysqcn.com
 - yysweb.com
 - yytcdn.com
@@ -51000,6 +51017,7 @@ domain_suffix_set:
 - cybstar.com
 - cyc2018.xyz
 - cyctapp.com
+- cydiabc.top
 - cydiakk.com
 - cygbdst.com
 - cyhazyy.com
@@ -65951,6 +65969,7 @@ domain_suffix_set:
 - codebuddy.ai
 - codeeeee.com
 - codelink.vip
+- codeloop.top
 - codemart.com
 - coder100.com
 - coderbee.net
@@ -67515,6 +67534,7 @@ domain_suffix_set:
 - geekhour.net
 - geekpark.net
 - geeksman.com
+- geektool.top
 - geektutu.com
 - geelevel.com
 - geely.com.qa
@@ -73348,6 +73368,7 @@ domain_suffix_set:
 - shaoerbc.org
 - shaolvjt.com
 - shaoxiao.net
+- share123.top
 - share2uu.com
 - share404.com
 - shareate.com
@@ -76283,6 +76304,7 @@ domain_suffix_set:
 - yipingsj.com
 - yipinpai.com
 - yipuping.com
+- yiqiaigc.com
 - yiqiao88.com
 - yiqibazi.com
 - yiqibing.com
@@ -82372,6 +82394,7 @@ domain_suffix_set:
 - jszhiping.com
 - jszhongci.com
 - jtexpress.com
+- jtexpress.top
 - jtfengtou.com
 - jtmedical.com
 - jubaozang.com
@@ -86280,6 +86303,7 @@ domain_suffix_set:
 - webankwld.com
 - webankwyd.com
 - webpackjs.com
+- webportal.top
 - webpower.asia
 - webterren.com
 - webtrncdn.com
@@ -87917,6 +87941,7 @@ domain_suffix_set:
 - zjvending.com
 - zjwfgroup.com
 - zjwttools.com
+- zjxingyun.xin
 - zjyangfan.com
 - zjyanxing.com
 - zjyingcai.com
@@ -92560,6 +92585,7 @@ domain_suffix_set:
 - mintaibank.com
 - minxing365.com
 - mirahomes.shop
+- misaka-net.top
 - missionses.com
 - mitai-link.com
 - mitangtuan.com
@@ -95180,6 +95206,7 @@ domain_suffix_set:
 - xiaoyastar.com
 - xiaoyatong.com
 - xiaoyueyun.com
+- xiaoyuzhou.com
 - xiaozhimed.com
 - xiaozhiyun.com
 - xiaozhoumo.com
@@ -101113,6 +101140,7 @@ domain_suffix_set:
 - yudamedical.com
 - yuedainvest.com
 - yuegongyutu.com
+- yuehuamusic.com
 - yueliangshi.com
 - yueqiweixiu.com
 - yueweimusic.com

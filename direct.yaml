@@ -1,6 +1,6 @@
 # CN 国内规则集（Egern 原生格式）
 # 来源: QuixoticHeart cn.yaml + blackmatrix7 ChinaMaxNoIP + MetaCubeX geosite cn + Loyalsoldier direct（国内部分）+ Hackl0us CN + 人工补漏，合并去重
-# 更新: 2026-12-25 | 共 112717 条
+# 更新: 2026-12-26 | 共 112720 条
 
 no_resolve: true
 domain_set:
@@ -60725,6 +60725,7 @@ domain_suffix_set:
 - waesedu.com
 - wafatea.com
 - wafunny.com
+- waijiao.com
 - waimai.zone
 - waitsun.com
 - wajueji.com
@@ -87496,6 +87497,7 @@ domain_suffix_set:
 - yuhougame.com
 - yujianpay.com
 - yukicomic.com
+- yukuaiban.com
 - yulangair.com
 - yuledaily.com
 - yulincard.com
@@ -104339,6 +104341,7 @@ domain_suffix_set:
 - shenchengtou.com
 - shenchigroup.com
 - shenda-group.com
+- shenfenzheng.com
 - shengdaosoft.com
 - shengdaprint.com
 - shengfanwang.com

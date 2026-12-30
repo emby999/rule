@@ -1,6 +1,6 @@
 # CN 国内规则集（Egern 原生格式）
 # 来源: QuixoticHeart cn.yaml + blackmatrix7 ChinaMaxNoIP + MetaCubeX geosite cn + Loyalsoldier direct（国内部分）+ Hackl0us CN + 人工补漏，合并去重
-# 更新: 2026-12-29 | 共 112731 条
+# 更新: 2026-12-30 | 共 112745 条
 
 no_resolve: true
 domain_set:
@@ -14072,6 +14072,7 @@ domain_suffix_set:
 - cynee.net
 - cyruc.com
 - cys.world
+- cysuo.com
 - cyuew.com
 - cyzwb.com
 - cz-yk.com
@@ -28454,6 +28455,7 @@ domain_suffix_set:
 - aso114.com
 - aso120.com
 - asoasm.com
+- asofme.com
 - asosde.com
 - asp168.com
 - asp300.com
@@ -49179,6 +49181,8 @@ domain_suffix_set:
 - asklink.com
 - askpanda.cc
 - asnowsz.com
+- asofone.com
+- asofone.xyz
 - asp8php.com
 - aspnet.tech
 - asty664.com
@@ -51499,6 +51503,7 @@ domain_suffix_set:
 - doshome.com
 - dotamax.com
 - dotgate.com
+- doubao.link
 - doubean.com
 - doubilm.com
 - doubo03.com
@@ -64239,6 +64244,7 @@ domain_suffix_set:
 - allawnfs.com
 - allchips.com
 - allinpay.com
+- allsaints.tv
 - alltoall.net
 - alltobid.com
 - alltosun.com
@@ -70055,6 +70061,7 @@ domain_suffix_set:
 - kbtingdu.com
 - kcbebank.com
 - kchezhan.com
+- kdgalaxy.com
 - kdgcsoft.com
 - kdhj-edu.net
 - keaidian.com
@@ -88565,6 +88572,8 @@ domain_suffix_set:
 - allinpaygx.com
 - allinpayhb.com
 - allinpaysz.com
+- allsaints.site
+- allsaintsm.com
 - allsenseww.com
 - allshiping.com
 - allstatics.com
@@ -96369,6 +96378,7 @@ domain_suffix_set:
 - allenmarket.com
 - alliancebrh.com
 - allied-corp.com
+- allsaints.group
 - alonemonkey.com
 - amchamchina.org
 - amflowbikes.com
@@ -96466,6 +96476,7 @@ domain_suffix_set:
 - baidu-mgame.com
 - baidudaquan.com
 - baidustatic.com
+- baiduyijian.com
 - baiduyuncdn.com
 - baiduyuncdn.net
 - baiduyundns.com
@@ -97738,6 +97749,7 @@ domain_suffix_set:
 - gongying405.com
 - gongyingshi.com
 - gongyipuhui.com
+- gongzuobang.com
 - good-import.com
 - goode-china.com
 - goodealwigs.com
@@ -104081,6 +104093,7 @@ domain_suffix_set:
 - qianlimafile.com
 - qianqiankeji.xyz
 - qianshuixing.com
+- qianwenaiapi.com
 - qianxingniwo.com
 - qianxuecloud.com
 - qianxueyunke.com
@@ -111583,6 +111596,7 @@ domain_suffix_set:
 - tencentcloudcore.com
 - tencentcloudipv6.com
 - tencentcloudlive.com
+- tencentcloudmaas.com
 - tengchangjiancai.com
 - tez-tencentclb.cloud
 - tezhongzhuangbei.com

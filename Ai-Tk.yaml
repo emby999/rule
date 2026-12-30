@@ -1,7 +1,7 @@
 # AI + TikTok + 虚拟货币分流规则合集
 # 合并自 blackmatrix7 (TikTok/OpenAI)、Repcz (TikTok/OpenAI/AI)、EAlyce (OpenAI)、YUDIDIFEI (AI)、yfamilys (Binance) 共 8 个规则集 + 人工维护的虚拟货币条目，去重后合并为 Egern 规则集格式
-# 更新: 2026-12-29 | 共 905 条
-# 另人工补充 111 条（主流交易所/钱包/DeFi/AI 服务 + 多源对比分析补漏）
+# 更新: 2026-12-30 | 共 944 条
+# 另人工补充 146 条（主流交易所/钱包/DeFi/AI 服务 + 多源对比分析补漏）
 
 no_resolve: true
 domain_set:
@@ -40,6 +40,7 @@ domain_set:
   - apple-relay.apple.com
   - courses.snapsolve.com
   - services.bingapis.com
+  - stitch.googleapis.com
   - anthropic-com.ghost.io
   - lf16-csp.oecstatic.com
   - lf19-csp.oecstatic.com
@@ -123,6 +124,7 @@ domain_set:
   - production-copilot-host-centralus.webpubsub.azure.com
   - production-copilot-host-austriaeast.webpubsub.azure.com
   - production-copilot-host-centralus-02.webpubsub.azure.com
+  - antigravity-cli-auto-updater-974169037036.us-central1.run.app
 domain_keyword_set:
   - okx
   - huobi
@@ -177,6 +179,7 @@ domain_suffix_set:
   - htx.com
   - ipfs.io
   - jaxx.io
+  - jina.ai
   - kilo.ai
   - kimi.ai
   - krea.ai
@@ -219,6 +222,7 @@ domain_suffix_set:
   - cody.dev
   - coze.com
   - curve.fi
+  - d-id.com
   - devin.ai
   - dola.com
   - earni.fi
@@ -230,21 +234,27 @@ domain_suffix_set:
   - hark.com
   - hf.space
   - kiro.dev
+  - krisp.ai
+  - lindy.ai
   - manus.ai
   - manus.im
   - mdex.com
   - mdex.one
+  - meshy.ai
   - mexc.com
+  - nano.org
   - nftgo.io
   - okex.com
   - otter.ai
   - pika.art
   - pump.fun
   - rabby.io
+  - scite.ai
   - sider.ai
   - sora.com
   - suno.com
   - syntx.ai
+  - tavus.io
   - today.ai
   - token.im
   - udio.com
@@ -266,12 +276,16 @@ domain_suffix_set:
   - cursor.sh
   - deepl.com
   - eigent.ai
+  - fathom.ai
   - gamma.app
+  - google.ai
   - grazie.ai
+  - hedra.com
   - heygen.ai
   - htx.co.nz
   - infura.io
   - jasper.ai
+  - kaiber.ai
   - lbank.com
   - llama.com
   - loudme.ai
@@ -298,9 +312,11 @@ domain_suffix_set:
   - zkscan.io
   - zksync.io
   - aicoin.com
+  - aider.chat
   - aimoon.com
   - apy999.com
   - atmeta.com
+  - base44.com
   - binance.cc
   - binance.co
   - binance.me
@@ -322,7 +338,6 @@ domain_suffix_set:
   - clawhub.ai
   - cohere.com
   - coin.dance
-  - coinex.com
   - crewai.com
   - crixet.com
   - crypto.com
@@ -333,12 +348,15 @@ domain_suffix_set:
   - devcon.org
   - domoai.app
   - domoai.com
+  - elicit.com
   - envato.com
   - f2pool.com
   - factory.ai
   - falrun.com
   - fish.audio
   - gemini.com
+  - gradio.app
+  - granola.ai
   - grok.x.com
   - hbabit.com
   - hbfile.net
@@ -387,7 +405,9 @@ domain_suffix_set:
   - solana.com
   - solscan.io
   - sonauto.ai
+  - soniox.com
   - stripe.com
+  - tavily.com
   - tiktok.com
   - tiktokv.eu
   - tiktokv.us
@@ -442,6 +462,7 @@ domain_suffix_set:
   - deribit.com
   - dextools.io
   - dubverse.ai
+  - emergent.sh
   - eosflare.io
   - eospark.com
   - ethereum.cn
@@ -477,6 +498,9 @@ domain_suffix_set:
   - phantom.app
   - pixverse.ai
   - producer.ai
+  - replika.com
+  - roocode.com
+  - roomote.dev
   - saasexch.cc
   - saasexch.co
   - saasexch.io
@@ -501,6 +525,7 @@ domain_suffix_set:
   - antspace.dev
   - avax.network
   - basescan.org
+  - beautiful.ai
   - bgstatic.com
   - binance.info
   - binancezh.be
@@ -550,6 +575,7 @@ domain_suffix_set:
   - earendil.com
   - ethereum.org
   - etherscan.io
+  - fireflies.ai
   - fireworks.ai
   - fragment.com
   - hecoview.com
@@ -571,6 +597,7 @@ domain_suffix_set:
   - openspec.dev
   - poloniex.com
   - poly.network
+  - quillbot.com
   - runwayml.com
   - saasexch.com
   - sgpstatp.com
@@ -593,6 +620,7 @@ domain_suffix_set:
   - wbtc.network
   - whitebit.com
   - windsurf.com
+  - worldlabs.ai
   - youmind.site
   - ai.google.dev
   - anthropic.com
@@ -618,6 +646,7 @@ domain_suffix_set:
   - coingecko.com
   - coinglass.com
   - coinone.co.kr
+  - consensus.app
   - cryptorank.io
   - cryptoslam.io
   - cursorapi.com
@@ -632,6 +661,7 @@ domain_suffix_set:
   - eostracker.io
   - ethermine.org
   - etherscan.com
+  - firecrawl.dev
   - flashbots.net
   - flowmusic.app
   - gemini.google
@@ -657,9 +687,11 @@ domain_suffix_set:
   - saasexch.info
   - searchgpt.com
   - speechify.com
+  - sudowrite.com
   - tiktokcdn.com
   - tlivepush.com
   - tokenview.com
+  - topazlabs.com
   - ttlivecdn.com
   - ttoversea.net
   - ttwebview.com
@@ -669,6 +701,7 @@ domain_suffix_set:
   - api.nvidia.com
   - appsflayer.com
   - asproexapi.com
+  - assemblyai.com
   - binance.vision
   - binanceapi.com
   - binancecnt.com
@@ -697,11 +730,14 @@ domain_suffix_set:
   - hyperagent.com
   - liveperson.net
   - midjourney.com
+  - moonvalley.com
   - nftcalendar.io
   - oaistatsig.com
   - perplexity.com
   - plannotator.ai
+  - playground.com
   - polymarket.com
+  - stackblitz.com
   - statsigapi.net
   - superagent.com
   - tik-tokapi.com
@@ -709,6 +745,7 @@ domain_suffix_set:
   - tiktokshop.com
   - tradeblock.com
   - windsurf.build
+  - writesonic.com
   - anythingllm.com
   - api.statsig.com
   - apis.google.com
@@ -773,6 +810,7 @@ domain_suffix_set:
   - jules.google.com
   - launchdarkly.com
   - nousresearch.com
+  - playgroundai.com
   - tiktokcdn-eu.com
   - tiktokcdn-eu.net
   - tiktokcdn-in.com
@@ -801,6 +839,7 @@ domain_suffix_set:
   - oystermercury.top
   - primeintellect.ai
   - sso.amazonaws.com
+  - stitch.google.com
   - tiktokstaticb.com
   - tokenterminal.com
   - velodrome.finance

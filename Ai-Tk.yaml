@@ -1,7 +1,7 @@
 # AI + TikTok + 虚拟货币分流规则合集
 # 合并自 blackmatrix7 (TikTok/OpenAI)、Repcz (TikTok/OpenAI/AI)、EAlyce (OpenAI)、YUDIDIFEI (AI)、yfamilys (Binance) 共 8 个规则集 + 人工维护的虚拟货币条目，去重后合并为 Egern 规则集格式
-# 更新: 2026-12-30 | 共 944 条
-# 另人工补充 146 条（主流交易所/钱包/DeFi/AI 服务 + 多源对比分析补漏）
+# 更新: 2026-12-31 | 共 946 条
+# 另人工补充 148 条（主流交易所/钱包/DeFi/AI 服务 + 多源对比分析补漏）
 
 no_resolve: true
 domain_set:
@@ -462,6 +462,8 @@ domain_suffix_set:
   - deribit.com
   - dextools.io
   - dubverse.ai
+  - easicoin.io
+  - easycoin.io
   - emergent.sh
   - eosflare.io
   - eospark.com
